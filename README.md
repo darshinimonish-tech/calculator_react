@@ -246,7 +246,8 @@ button:hover {
 
 ## OUTPUT
 <img width="1423" height="886" alt="Screenshot 2026-12-07 193028" src="https://github.com/user-attachments/assets/efb877fe-eac7-4056-8f33-4e0b741abe06" />
-![Uploading Screenshot 2026-12-07 193041.png…]()
+<img width="1225" height="877" alt="Screenshot 2026-12-07 193041" src="https://github.com/user-attachments/assets/db30a300-f560-45b9-9308-c916af9c16f4" />
+
 
 
 
