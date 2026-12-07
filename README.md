@@ -1,8 +1,8 @@
-<<<<<<< HEAD
+
 # Ex04 Simple Calculator - React Project
 ## Date:14-03-2026
-## Name : 
-## Reg No :
+## Name :DARSHINI R 
+## Reg No :212225040054
 
 ## AIM
 To  develop a Simple Calculator using React.js with clean and responsive design, ensuring a smooth user experience across different screen sizes.
@@ -245,8 +245,8 @@ button:hover {
 ```
 
 ## OUTPUT
-"C:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot 2026-12-07 193028.png"
-"C:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot 2026-12-07 193041.png"
-=======
-# calculator_react
->>>>>>> 3db07c8b71045bdf5f840a0ecc30db6f033c51bc
+<img width="1423" height="886" alt="Screenshot 2026-12-07 193028" src="https://github.com/user-attachments/assets/efb877fe-eac7-4056-8f33-4e0b741abe06" />
+![Uploading Screenshot 2026-12-07 193041.png…]()
+
+
+
