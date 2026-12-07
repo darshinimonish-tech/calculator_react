@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ex04 Simple Calculator - React Project
 ## Date:14-03-2026
 ## Name : 
@@ -246,3 +247,6 @@ button:hover {
 ## OUTPUT
 "C:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot 2026-12-07 193028.png"
 "C:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot 2026-12-07 193041.png"
+=======
+# calculator_react
+>>>>>>> 3db07c8b71045bdf5f840a0ecc30db6f033c51bc
